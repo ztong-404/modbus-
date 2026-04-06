@@ -1,0 +1,12 @@
+{
+    "ModbusDevice": {
+        "DataBits": 0,
+        "Parity": 0,
+        "Rate": 0,
+        "StopBits": 0,
+        "hexData": "",
+        "isCRC16": false,
+        "isShowHEX": false,
+        "strData": ""
+    }
+}
